@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form for blood donation</title>
+</head>
+
+<body>
+    <h1>form to Blood donation </h1>
+    <form action="post">
+        <div>
+            <label for="username">Enter user name</label>
+            <input type="text" id="username " name="username" placeholder="Enter your name" autofocus required>
+        </div>
+        <div>
+            <input type="radio" name="gander" id="male" value="male">
+            <label for="male">male</label>
+            <input type="radio" name="gander" id="female" value="female">
+            <label for="female">female</label>
+        </div>
+        <div>
+            <input type="checkbox" name="subscribe" id="subscribe" value="yes">
+            <label for="subscribe">click the box</label>
+        </div>
+        <div>
+            <textarea id="comment" name="coment" placeholder="Enter your comment ......"  cols="30" rows="3"></textarea>
+        </div>
+        <div>
+            <label for="type">select the blood type</label>
+            <select name=" blood-type " id="type">
+
+                <option value=" A+">A+</option>
+                <option value=" A-">A-</option>
+                <option value=" B+">B+</option>
+                <option value=" B-">B-</option>
+            </select>
+        </div>
+    </form>
+
+
+</body>
+
+</html>
